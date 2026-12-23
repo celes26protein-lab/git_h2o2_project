@@ -43,6 +43,7 @@ One-way ANOVA revealed highly significant differences in solute–water hydrogen
 
 - F = 974.7
 - p < 0.001
+  
 > **Note on the statistics:** this one-way ANOVA treats each trajectory frame
 > as an independent sample. The frames are autocorrelated (the effective
 > sample size is roughly 50 per compound, not 501), so the p-value is not
